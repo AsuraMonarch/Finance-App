@@ -43,11 +43,56 @@ A multi-functional AI system combining NLP, Generative AI, and Machine Learning 
 - OpenAI API key (for Chatbot and PDF Q&A)
 - Internet connection for downloading models
 
-## 🚀 Installation
+## 🚀 Quick Start
 
-### Step 1: Clone or Download the Project
+### Option 1: Run Demo (No Installation Required)
 ```bash
-cd ai-assistant-app
+# Start the demo server
+python simple_server.py
+# Open http://localhost:8000 in your browser
+```
+
+### Option 2: Full Installation (Requires Dependencies)
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Set up your OpenAI API key
+cp .env.example .env
+# Edit .env and add your OPENAI_API_KEY
+
+# Run the full app
+streamlit run app.py
+```
+
+## 📖 Usage
+
+1. **Chatbot**: Type any question in the chat interface
+2. **Sentiment Analysis**: Paste text to analyze emotions
+3. **Text Summarization**: Input long text for concise summaries
+4. **PDF Q&A**: Upload PDF files and ask questions about their content
+
+## 🎯 Demo Features
+
+The app includes a simplified HTML demo (`index_simple.html`) that showcases the interface without requiring full dependency installation. Perfect for presentations and client demos!
+
+## 📁 Project Structure
+
+```
+ai-assistant-app/
+├── app.py                 # Main Streamlit application
+├── chatbot.py            # OpenAI-powered conversation handler
+├── sentiment.py          # Sentiment analysis with DistilBERT
+├── summarizer.py         # Text summarization with BART
+├── pdf_qa.py            # PDF processing and Q&A
+├── config.py            # Configuration settings
+├── utils.py             # Helper functions
+├── requirements.txt     # Python dependencies
+├── .env.example        # Environment variables template
+├── index_simple.html   # Demo interface (no dependencies needed)
+├── simple_server.py    # Demo server script
+└── README.md           # This file
+```
 ```
 
 ### Step 2: Create Virtual Environment
